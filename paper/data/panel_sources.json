@@ -1,0 +1,47 @@
+{
+  "mmlu": {
+    "url": "https://huggingface.co/datasets/cais/mmlu/resolve/main/all/test-00000-of-00001.parquet",
+    "sha256": "74a41822ce7d3def56e1682f958469c04642a5336a5ce912fa375fdb90fb25d7",
+    "rows": 14042,
+    "source": "https://huggingface.co/datasets/cais/mmlu",
+    "metadata_revision": "c30699e8356da336a370243923dbaf21066bb9fe",
+    "card_license": "mit"
+  },
+  "hellaswag": {
+    "url": "https://huggingface.co/datasets/Rowan/hellaswag/resolve/main/data/train-00000-of-00001.parquet",
+    "sha256": "cacb12587faa63d7f723a72d61d12bfa94b140446f5a6a0a2e1c6906ab88bf02",
+    "rows": 39905,
+    "source": "https://huggingface.co/datasets/Rowan/hellaswag",
+    "metadata_revision": "218ec52e09a7e7462a5400043bb9a69a41d06b76",
+    "card_license": "unspecified"
+  },
+  "social": {
+    "url": "https://huggingface.co/datasets/allenai/social_i_qa/resolve/refs%2Fconvert%2Fparquet/default/train/0000.parquet",
+    "sha256": "7c4fabfbb03842c565303e30b84bf52189981a4c10610d2eb84ebb410a62e630",
+    "rows": 33410,
+    "source": "https://huggingface.co/datasets/allenai/social_i_qa",
+    "metadata_revision": "8835ceb9141d7896d9d968634a9b21ae440e3ec5",
+    "card_license": "unspecified"
+  },
+  "wino": {
+    "url": "https://huggingface.co/datasets/allenai/winogrande/resolve/main/winogrande_xl/train-00000-of-00001.parquet",
+    "sha256": "5d8c38ad12b9a6c88f79b6e00aaf0f40781f93d4f94816f6cff2b67625d67399",
+    "rows": 40398,
+    "source": "https://huggingface.co/datasets/allenai/winogrande",
+    "metadata_revision": "01e74176c63542e6b0bcb004dcdea22d94fb67b5",
+    "card_license": "unspecified"
+  },
+  "quartz": {
+    "dataset": "allenai/quartz",
+    "revision": "28c1dbb56caf81799296cb17892fa73402e23464",
+    "license": "CC BY 4.0",
+    "sha256": {
+      "data/test-00000-of-00001.parquet": "78c4c77cfc1ad0e65dbdfeec4ed788117e73484ad44f6a2aebf43e08c7fba2e8",
+      "data/validation-00000-of-00001.parquet": "91afc8bbdb1b6b67f35f05ea4b4dbc1ba718ec2469be665a386c46b4648a1fb4",
+      "data/train-00000-of-00001.parquet": "edeb1fa716d945ee198c9f5ce5ab6cad4d847e714ff7463834dee422c8450035"
+    },
+    "source": "https://huggingface.co/datasets/allenai/quartz",
+    "metadata_revision": "28c1dbb56caf81799296cb17892fa73402e23464",
+    "card_license": "cc-by-4.0"
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "within_run": true,
+  "model_seconds": 13467.286979859113,
+  "routed_answer_audit": {
+    "A": {
+      "old_hits": 71937,
+      "new_hits": 71948,
+      "change": 990
+    },
+    "B1": {
+      "old_hits": 16054,
+      "new_hits": 16070,
+      "change": 238
+    }
+  },
+  "attention": {
+    "cudnn_vary_qkv": 0,
+    "cudnn_vary_attention": 41,
+    "cudnn_vary_hidden": 41,
+    "cudnn_vary_z": 41,
+    "cudnn_vary_margin": 41,
+    "cudnn_same_default_z": 400,
+    "cudnn_same_default_attention": 400,
+    "default_vary_qkv": 0,
+    "default_vary_attention": 41,
+    "default_vary_hidden": 41,
+    "default_vary_z": 41,
+    "default_vary_margin": 41,
+    "default_same_default_z": 400,
+    "default_same_default_attention": 400,
+    "flash_vary_qkv": 0,
+    "flash_vary_attention": 0,
+    "flash_vary_hidden": 0,
+    "flash_vary_z": 0,
+    "flash_vary_margin": 0,
+    "flash_same_default_z": 0,
+    "flash_same_default_attention": 0,
+    "repeat_vary_qkv": 0,
+    "repeat_vary_attention": 41,
+    "repeat_vary_hidden": 41,
+    "repeat_vary_z": 41,
+    "repeat_vary_margin": 41,
+    "repeat_same_default_z": 400,
+    "repeat_same_default_attention": 400
+  },
+  "argmax": {
+    "default": {
+      "changed_logits": 274,
+      "changed_argmax": 8
+    },
+    "flash": {
+      "changed_logits": 0,
+      "changed_argmax": 0
+    },
+    "cudnn": {
+      "changed_logits": 274,
+      "changed_argmax": 8
+    }
+  }
+}

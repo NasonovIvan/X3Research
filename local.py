@@ -24,6 +24,9 @@ def fingerprint(study):
         files.extend(
             p for p in folder.rglob("*") if p.suffix in {".json", ".py", ".md"}
         )
+    if (study / "inputs.json").exists():
+        files.extend((BASE / "development").glob("*.py"))
+        files.extend(BASE / "development" / f for f in json.loads((study / "inputs.json").read_bytes()).values())
     h = hashlib.sha256()
     for path in sorted(files):
         h.update(path.relative_to(BASE).as_posix().encode())
@@ -134,11 +137,12 @@ def score(study, out):
         subprocess.run(
             [sys.executable, study / "analysis/compare.py", out], stdout=log, check=True
         )
-        subprocess.run(
-            [sys.executable, CORE / "readout_analysis.py", study, out],
-            stdout=log,
-            check=True,
-        )
+        if study.name in ("s57", "s64"):
+            subprocess.run(
+                [sys.executable, CORE / "readout_analysis.py", study, out],
+                stdout=log,
+                check=True,
+            )
     print((out / "comparison.txt").read_text())
 
 

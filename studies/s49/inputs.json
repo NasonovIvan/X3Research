@@ -1,0 +1,4 @@
+{
+  "prompts.json": "s49_prompts.json.gz",
+  "train.json": "s47_train.json.gz"
+}

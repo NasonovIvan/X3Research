@@ -1,0 +1,1 @@
+Python 3 + NumPy 2.4.6. Run python replay.py. Only numeric observations and checkpoint/task tags. Correctness at early, combined and full, route ranks, millisecond costs. risk = RFR. Scores are in percent, differences in percentage points. within is a fraction. Seed 5709, 10000 replicates, repeat 2 primary.

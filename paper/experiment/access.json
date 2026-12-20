@@ -1,0 +1,193 @@
+{
+  "scope": "Access references only. The model or dataset card at metadata_revision can differ from the original experiment snapshot. Identify inputs by file digests. Unspecified indicates that no license was identified in the checked metadata. No permission is inferred.",
+  "datasets": {
+    "mmlu.jsonl": {
+      "source": "https://huggingface.co/datasets/cais/mmlu",
+      "metadata_revision": "c30699e8356da336a370243923dbaf21066bb9fe",
+      "card_license": "mit"
+    },
+    "hellaswag.jsonl": {
+      "source": "https://huggingface.co/datasets/Rowan/hellaswag",
+      "metadata_revision": "218ec52e09a7e7462a5400043bb9a69a41d06b76",
+      "card_license": "unspecified"
+    },
+    "social.jsonl": {
+      "source": "https://huggingface.co/datasets/allenai/social_i_qa",
+      "metadata_revision": "8835ceb9141d7896d9d968634a9b21ae440e3ec5",
+      "card_license": "unspecified"
+    },
+    "wino.jsonl": {
+      "source": "https://huggingface.co/datasets/allenai/winogrande",
+      "metadata_revision": "01e74176c63542e6b0bcb004dcdea22d94fb67b5",
+      "card_license": "unspecified"
+    },
+    "quartz": {
+      "source": "https://huggingface.co/datasets/allenai/quartz",
+      "metadata_revision": "28c1dbb56caf81799296cb17892fa73402e23464",
+      "card_license": "cc-by-4.0"
+    },
+    "openbookqa.zip": {
+      "source": "https://huggingface.co/datasets/allenai/openbookqa",
+      "metadata_revision": "388097ea7776314e93a529163e0fea805b8a6454",
+      "card_license": "unspecified"
+    },
+    "csqa_train.jsonl": {
+      "source": "https://huggingface.co/datasets/tau/commonsense_qa",
+      "metadata_revision": "94630fe30dad47192a8546eb75f094926d47e155",
+      "card_license": "mit"
+    },
+    "sciq_test.json": {
+      "source": "https://huggingface.co/datasets/allenai/sciq",
+      "metadata_revision": "2c94ad3e1aafab77146f384e23536f97a4849815",
+      "card_license": "cc-by-nc-3.0"
+    },
+    "piqa_dev.jsonl": {
+      "source": "https://huggingface.co/datasets/ybisk/piqa",
+      "metadata_revision": "2e8ac2dffd59bac8c3c6714948f4c551a0848bb0",
+      "card_license": "unspecified"
+    },
+    "piqa_dev-labels.lst": {
+      "source": "https://huggingface.co/datasets/ybisk/piqa",
+      "metadata_revision": "2e8ac2dffd59bac8c3c6714948f4c551a0848bb0",
+      "card_license": "unspecified"
+    },
+    "cosmos.csv": {
+      "source": "https://github.com/wilburOne/cosmosqa/tree/b6eb99cca4e2a51dd28a9a6f562534872d851639",
+      "card_license": "unspecified"
+    }
+  },
+  "weights": {
+    "hs": {
+      "source": "https://huggingface.co/IFM/LoopedLM-P2-huginn-s-huginn-linear",
+      "metadata_revision": "ba5702d919f815fa6345bb1b04dcf30ac44099fe",
+      "card_license": "apache-2.0"
+    },
+    "huginn": {
+      "source": "https://huggingface.co/tomg-group-umd/huginn-0125",
+      "metadata_revision": "bb6621b65e90b6a4b9b29ef88dc83866d450470c",
+      "card_license": "apache-2.0"
+    },
+    "ink": {
+      "source": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
+      "metadata_revision": "5703cc202c340ac1bfcaa761345d5fd4cfc1d21c",
+      "card_license": "apache-2.0"
+    },
+    "llama": {
+      "source": "https://huggingface.co/irafm-llm/Recurrent-Llama-3.2-1B",
+      "metadata_revision": "eefd08cd0caead1ea5db6cf62a06ccb69cf8d638",
+      "card_license": "llama3.2"
+    },
+    "loopq": {
+      "source": "https://huggingface.co/Thrillcrazyer/Qwen3_1.7B_LoopUS",
+      "metadata_revision": "5d66726aa98197c1b5876e26339cf393d82b436c",
+      "card_license": "apache-2.0"
+    },
+    "loopt": {
+      "source": "https://huggingface.co/Thrillcrazyer/TinyLlama_v1.1_LoopUS",
+      "metadata_revision": "f7aafe85f45c6276d0968870c68727ffc7e239bd",
+      "card_license": "apache-2.0"
+    },
+    "muon": {
+      "source": "https://huggingface.co/Mihara-bot/LoopLM-Llama3Arch-2_3x6_0-Muon",
+      "metadata_revision": "18c377c16956aef93580f1070d7b81a3b168ac6f",
+      "card_license": "apache-2.0"
+    },
+    "olmo": {
+      "source": "https://huggingface.co/smcleish/Recurrent-OLMo-2-0425-train-recurrence-8",
+      "metadata_revision": "275fda2d696a60b51a43bff3eb5a56b33962f12b",
+      "card_license": "apache-2.0"
+    },
+    "ortho": {
+      "source": "https://huggingface.co/IFM/LoopedLM-P2-huginn-s-orthoinj",
+      "metadata_revision": "899371586cd9709fada77b22055e6dde1ec39984",
+      "card_license": "apache-2.0"
+    },
+    "ouro": {
+      "source": "https://huggingface.co/ByteDance/Ouro-1.4B",
+      "metadata_revision": "574fa66cb8bf5abdc979642d01cf2b79b16bfab1",
+      "card_license": "apache-2.0"
+    },
+    "ouro26": {
+      "source": "https://huggingface.co/ByteDance/Ouro-2.6B",
+      "metadata_revision": "1ed04250da1a9936042725d302e81c8fa2ab5abd",
+      "card_license": "apache-2.0"
+    },
+    "parsmall": {
+      "source": "https://huggingface.co/SandyResearch/parcae-140m",
+      "metadata_revision": "236739ce93ba1afc1b3f172fb4a509f4500d2852",
+      "card_license": "unspecified"
+    },
+    "ps": {
+      "source": "https://huggingface.co/IFM/LoopedLM-P2-huginn-s-parcae",
+      "metadata_revision": "2b41028321ceabff73c7de4909fc46f9d258dc21",
+      "card_license": "apache-2.0"
+    },
+    "recsmol": {
+      "source": "https://github.com/raymin0223/mixture_of_recursions",
+      "checkpoint": "Recursive SmolLM rec4 middle-cycle",
+      "card_license": "unspecified",
+      "released_files": [
+        {
+          "name": "config.json",
+          "bytes": 673,
+          "sha256": "e31860f664ac6f322e5e8c52654e8d7bd580afe904824f608fcafabe038ee255"
+        },
+        {
+          "name": "tokenizer.json",
+          "bytes": 3522656,
+          "sha256": "7d27c493c729a66ecefc837280b05d948b1ed50d130eebdbf911b1b36cf38ed7"
+        },
+        {
+          "name": "tokenizer_config.json",
+          "bytes": 3747,
+          "sha256": "ca33161368e2e6a888e70385e5475ba8787b41befbeb0061ecfa25c7417187e9"
+        },
+        {
+          "name": "pytorch_model.bin",
+          "bytes": 385452293,
+          "sha256": "693812368b8fa9c3bc7fa5c09d99b5e6fa17f24a352d4ea9eb2f815b58380380"
+        }
+      ]
+    },
+    "small": {
+      "source": "https://huggingface.co/Dhiraj45/laughlm-loop-135m-pilot",
+      "metadata_revision": "06e1d0ba0f35f234682e4ada6a2d11ceb4ead393",
+      "card_license": "apache-2.0"
+    },
+    "think": {
+      "source": "https://huggingface.co/ByteDance/Ouro-1.4B-Thinking",
+      "metadata_revision": "3aaa2224253a92ca45cf2e3d427c360e1ef9c93d",
+      "card_license": "apache-2.0"
+    },
+    "think26": {
+      "source": "https://huggingface.co/ByteDance/Ouro-2.6B-Thinking",
+      "metadata_revision": "f1edd81e7ac41355db670500ceaf204e0f73af68",
+      "card_license": "apache-2.0"
+    },
+    "m055": {
+      "source": "https://huggingface.co/Mihara-bot/LoopLM-Llama3Arch-0_5x3_5-Muon",
+      "metadata_revision": "31012f18eb0f6694bb30ad0bfd092ddfd7b7e085",
+      "card_license": "apache-2.0"
+    },
+    "m161": {
+      "source": "https://huggingface.co/Mihara-bot/LoopLM-Llama3Arch-1_3x6_1-Muon",
+      "metadata_revision": "6f596fdcf738d2bd62222b4ce2344ac3c88d18f2",
+      "card_license": "apache-2.0"
+    },
+    "m290": {
+      "source": "https://huggingface.co/Mihara-bot/LoopLM-Llama3Arch-2_2x9_0-Muon",
+      "metadata_revision": "d08853f17f68bbf262070d684818413b9d9c696c",
+      "card_license": "apache-2.0"
+    },
+    "mortho": {
+      "source": "https://huggingface.co/IFM/LoopedLM-P2-huginn-m-orthoinj",
+      "metadata_revision": "3751fa1c92861974c137a620da970b59a8554223",
+      "card_license": "apache-2.0"
+    },
+    "mpar": {
+      "source": "https://huggingface.co/IFM/LoopedLM-P2-huginn-m-parcae",
+      "metadata_revision": "0f1305465371a82f2cf175991f4fd95b7cfbb6bd",
+      "card_license": "apache-2.0"
+    }
+  }
+}

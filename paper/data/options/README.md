@@ -1,0 +1,13 @@
+# Option contrast ablation
+
+Run python -B data/options/tables.py from the project root (NumPy, Python 3.11). This rebuilds Tables 36–38, summary.json and four CSVs. The included numerical replay starts from the measured ranks, correctness and timings for all 22 checkpoints. It does not rerun inference, refit calibrators or reproduce the attention diagnostic.
+
+A combines four tasks. B1 is Cosmos QA. The questions, their order and the early depths are shared with the main evaluation. Do not pool answers across runs. For each checkpoint all three policies were evaluated together. Twenty checkpoints were retained in full. Inkling and Recursive SmolLM were rerun in full with a common answer-position readout.
+
+In observations.npz, models and groups identify the 22 rows and tasks lists 100 batches of 96. Correctness is indexed by model, batch, exit (early then late) and question. Orders are the stable permutations of questions for RFR, control and Margin. The timing axes are model, batch, repeat, method and increment (early computation plus ranking, then eight chunks of eight continuations). The setup array records milliseconds per checkpoint for RFR and control. Question texts, keys and hidden states are excluded.
+
+The control removes the option logit contrast and uses sigmoid of the original direction logit. It retains the two ranks, stable ordering, two queues and threshold 1.35. It fits its own logistic calibrator on historical transitions outside the target group. The timed control skips option extraction. Main-run Forecast also changes the ranking rule and cannot substitute for this control.
+
+The primary ablation uses 32 continuations on A. The second of three timing repeats defines the matched-time comparison. Question weights are drawn within batch and shared by models and methods. Joint draws also resample model groups. The 10,000 draws use seeds 5709 and 5710. In summary.json, strong6 denotes the six checkpoints above 50 percent on the earlier sample. Other16 and without_ink_ouro are sensitivity analyses. In integrity.json, old_hits and new_hits compare fixed-quota RFR against the main run. The separate attention check contributes no quality measurements.
+
+The scores array holds the float32 keys from timing repeat 2 with axes checkpoint, batch, policy and input position. Sorting each vector in stable descending order yields orders. The CPU check experiment/verify_options.py verifies all 6,600 permutations and reconstructs the fixed-quota repair and damage totals. See experiment/README.md for the two calibrators and the separate local model-facing path.
